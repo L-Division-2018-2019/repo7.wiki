@@ -43,7 +43,9 @@ https://www.google.com/url?sa=i&source=images&cd=&ved=&url=https%3A%2F%2Fwww.you
 5.  Intelligent mother board with smart Net-Work control by servo system.
 
    
-    https://p.globalsources.com/IMAGES/PDT/B1134051097/Jindex-Continuous-Flatbed-Inkjet-Cutter.jpg
+   ![](https://p.globalsources.com/IMAGES/PDT/B1134051097/Jindex-Continuous-Flatbed-Inkjet-Cutter.jpg)
+      fig 2.jindex comtinuous inkjet flatbet cutter.````
+
 
 
 
