@@ -1,3 +1,5 @@
+       > > > > > NEED STATEMENT-paper cutting machine.
+
 Generally, scissors are used for simple paper cutting. It is a method which results in wastage of papers because of mistakes such as wrong dimensions etc., and also even a simple cutting may take a long time. Hydraulic machines are also available for paper cutting. But it is used only for heavy paper cutting & sheet metal cutting in large industries and its cost is very high.
 
 To resolve this problem, we are going to build a “cnc paper cutting machine” which will be rather easy to build but also work effectively during paper cutting.  It is cheap, strong, readily available, easily cut, joined, and formed. 
@@ -13,6 +15,7 @@ In this machine a stepper motor is used to operate the machine in steps rather t
 Automatic box die cutting machine
 
 creasing wheel With servo motor-controlled Z axis, multi-functional tool-head made up of oscillating knife,, plotting pen and laser positioning pointers, it may cut corrugated paper up to 15mm thick, compact board, PVC board up to 5mm thick, and foam up to 30mm thick.[1]
+![fig 1](https://is.alicdn.com/img/pb/408/521/373/373521408_817.jpg)
 
 •	Donek tools paper cutter
 
