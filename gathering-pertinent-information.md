@@ -15,7 +15,7 @@ In this machine a stepper motor is used to operate the machine in steps rather t
 Automatic box die cutting machine
 
 creasing wheel With servo motor-controlled Z axis, multi-functional tool-head made up of oscillating knife,, plotting pen and laser positioning pointers, it may cut corrugated paper up to 15mm thick, compact board, PVC board up to 5mm thick, and foam up to 30mm thick.[1]
-![fig 1](https://is.alicdn.com/img/pb/408/521/373/373521408_817.jpg) [fig 1.automatic box die cutting machine]
+![fig 1](https://is.alicdn.com/img/pb/408/521/373/373521408_817.jpg) 
 
 •	Donek tools paper cutter
 
