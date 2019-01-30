@@ -15,12 +15,16 @@ In this machine a stepper motor is used to operate the machine in steps rather t
 Automatic box die cutting machine
 
 creasing wheel With servo motor-controlled Z axis, multi-functional tool-head made up of oscillating knife,, plotting pen and laser positioning pointers, it may cut corrugated paper up to 15mm thick, compact board, PVC board up to 5mm thick, and foam up to 30mm thick.[1]
-![fig 1](https://is.alicdn.com/img/pb/408/521/373/373521408_817.jpg) 
+![fig 1](https://is.alicdn.com/img/pb/408/521/373/373521408_817.jpg)
+
+      Fig1. automatic box die cutting machine. 
 
 •	Donek tools paper cutter
 
 Donek tools paper cutter machine with drag knife for cutting paper
-It uses servo motor and steeper motor to rotate the knife and foe 
+It uses servo motor and steeper motor to rotate the knife and for cutting the paper.
+https://www.google.com/url?sa=i&source=images&cd=&ved=&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DXkdeofKdjG4&psig=AOvVaw2eTubDLIELWVxY7uQjlqzS&ust=1548562608724679
+
 
 	
 •	Jindex continuous flatbet inkjet cutter
@@ -37,6 +41,10 @@ It uses servo motor and steeper motor to rotate the knife and foe
 4.  Automatic feeding paper device same thing with accuracy Inkjet plotter to suit the roll-paper contimuously working. 
 
 5.  Intelligent mother board with smart Net-Work control by servo system.
+
+   
+    https://p.globalsources.com/IMAGES/PDT/B1134051097/Jindex-Continuous-Flatbed-Inkjet-Cutter.jpg
+
 
 
 DIY PROJECTS.
