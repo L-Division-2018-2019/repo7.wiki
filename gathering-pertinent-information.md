@@ -10,7 +10,7 @@ In this machine a stepper motor is used to operate the machine in steps rather t
 
 
 
-•	.large[Existing solution to the above problem]
+•       Existing solution to the above problem
 
 Automatic box die cutting machine
 
