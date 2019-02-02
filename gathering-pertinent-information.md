@@ -1,6 +1,6 @@
        > > > > > NEED STATEMENT-paper cutting machine.
 
-Generally, scissors are used for simple paper cutting. It is a method which results in wastage of papers because of mistakes such as wrong dimensions etc., and also even a simple cutting may take a long time. Hydraulic machines are also available for paper cutting. But it is used only for heavy paper cutting & sheet metal cutting in large industries and its cost is very high.
+Generally, scissors are used for simple paper cutting. It is a method which results in wastage of papers because of mistakes such as wrong dimensions etc,and also even a simple cutting may take a long time. Hydraulic machines are also available for paper cutting. But it is used only for heavy paper cutting & sheet metal cutting in large industries and its cost is very high.
 
 To resolve this problem, we are going to build a “cnc paper cutting machine” which will be rather easy to build but also work effectively during paper cutting.  It is cheap, strong, readily available, easily cut, joined, and formed. 
 
