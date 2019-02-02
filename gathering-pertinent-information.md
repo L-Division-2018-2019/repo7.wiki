@@ -47,17 +47,6 @@ https://www.google.com/url?sa=i&source=images&cd=&ved=&url=https%3A%2F%2Fwww.you
 
 
 
-DIY PROJECTS.
-
-1.Paper cutting  and rewinding machine. 
-
-2.Automatic paper cutting machine using Geneva mechanism. 
-3.Arduino based paper cutting machine. [9].
-This paper cutting machine is made using Arduino and nema 17 stepper motor with oled GUI.
-4.Plc based paper cutting machine.
-
-This mechanism is used here in Automatic Paper Cutting Machine , where an Internal Geneva drive, helps to run the whole system. Along with this mechanism the system also consist a “Programmable Logic Controller” or commonly known as “PLC”. The PLC being the industrial grade digital computer provide us the full operational control over the system with the help of programming, also it makes the system fully automated. These two components makes the Automatic Paper Cutting Machine efficient in it’s task and reliable very up to the mark.
-
 •	Description of components used.
 
 Arduino Uno
