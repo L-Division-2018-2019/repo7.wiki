@@ -1,4 +1,4 @@
-       > > > > > NEED STATEMENT-paper cutting machine.
+# **NEED STATEMENT-paper cutting machine** .
 
 Generally,scissors are used for simple paper cutting. It is a method which results in wastage of papers because of mistakes such as wrong dimensions etc,and also even a simple cutting may take a long time. Hydraulic machines are also available for paper cutting. But it is used only for heavy paper cutting & sheet metal cutting in large industries and its cost is very high.
 
@@ -6,28 +6,28 @@ To resolve this problem, we are going to build a “cnc paper cutting machine”
 
 In this machine a stepper motor is used to operate the machine in steps rather than to move continuously.A dc motor is used to cut the machines.
 
+## **Existing solution to the above problem** ##
 
+**Automatic box die cutting machine**
+       
+Die Cutting Machine Is Adopt Programmable Controller, It Is Incorporated With Fully Automatic Feeding, Die-Cutting, Delivery, Obstacle Indicating, Checking And Measuring.
 
-•       Existing solution to the above problem
-
-Automatic box die cutting machine
-
-creasing wheel With servo motor-controlled Z axis, multi-functional tool-head made up of oscillating knife,, plotting pen and laser positioning pointers, it may cut corrugated paper up to 15mm thick, compact board, PVC board up to 5mm thick, and foam up to 30mm thick.[1]
 ![fig 1](https://is.alicdn.com/img/pb/408/521/373/373521408_817.jpg)
 
-      Fig1. automatic box die cutting machine. 
+ Fig1. automatic box die cutting machine. 
 
-•	Donek tools paper cutter
+**Donek tools paper cutter** 
 
 Donek tools paper cutter machine with drag knife for cutting paper
 It uses servo motor and steeper motor to rotate the knife and for cutting the paper.
-https://www.google.com/url?sa=i&source=images&cd=&ved=&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DXkdeofKdjG4&psig=AOvVaw2eTubDLIELWVxY7uQjlqzS&ust=1548562608724679
+
+https://www.google.com/url?
+
+sa=i&source=images&cd=&ved=&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DXkdeofKdjG4&psig=AOvVaw2eTubDLIELWVxY7uQjlqzS&ust=1548562608724679
 
 
 	
-•	Jindex continuous flatbet inkjet cutter
-
-
+**Jindex continuous flatbet inkjet cutter**
 
 1.  " Automatic knife depth adapting system "
        Help to easily find best knife-depth value as change to new or different knife in a second fully automatically.
@@ -42,39 +42,60 @@ https://www.google.com/url?sa=i&source=images&cd=&ved=&url=https%3A%2F%2Fwww.you
 
    
    ![](https://p.globalsources.com/IMAGES/PDT/B1134051097/Jindex-Continuous-Flatbed-Inkjet-Cutter.jpg)
-      fig 2.jindex comtinuous inkjet flatbet cutter.````
+   
+   fig 2.jindex comtinuous inkjet flatbet cutter.
 
 
 
 
-•	Description of components used.
+### **Description of components used**.
 
-Arduino Uno
+**Arduino Mega 2.60**
+
+![kn](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000067_featured_1_.jpg)
+
+fig 3. Arudino Mega
+
 Arduino is one of the most widely used microcontroller chips and kits. Arduino boards have sets of digital and analogue input and output pins. These microcontrollers can be programmed for several purposes
 
-•	Proximity Sensor
+**Proximity Sensor**
+
+![skdgjke](http://www.dnatechindia.com/image/cache/catalog/ir%20proximity%20sensor..-500x500.jpg)
+
+       fig 4. Proximity Sensor
 
 Proximity sensor emits an electromagnetic field and detects any disturbance in the field to check for obstacles nearby. The maximum distance that this sensor can detect is defined "nominal range". Some sensors have adjustments of the nominal range or means to report a graduated detection distance. Some know these processes as "thermosensation".
-•	DC motor
+
+**DC motor**
+
+![kjghekl](https://3l4sbp4ao2771ln0f54chhvm-wpengine.netdna-ssl.com/wp-content/uploads/2018/10/Maxon-Brushed-DC-Motor.jpg)
+
+       fig 5. DC Motor
 
 A DC motor is a device that converts electrical energy into mechanical energy. It is of vital importance for the industry today and is also important for engineers to look into the working principle of DC motor.It runs on direct current power. It works on the principle of electromagnetism. It consists of a current carrying coil which rotates under the influence of an electromagnetic field
 
-•	Switch.
+**Switch**
+
+![jfghe](https://p.globalsources.com/IMAGES/PDT/B1150638710/Honyone-illuminated-rocker-switch-10-250-12A-125V-AC-waterproof-rocker-switch-electric-switch.jpg)
+    
+       fig 6. Switch
 
 It is used to on and off the motor and to break the circuit.
 
-•	Market solutions available.
+## **Market solutions available**.
 
-The solutions available in market are.
+**The solutions available in market are**
 
 1.	https://m.indiamart.com/proddetail.php?i=4778145597
-A CNC paper cutting machine.
+    A CNC paper cutting machine.
 2.	https://m.indiamart.com/sri-muneshwar-paperplates/
 
 3.	https://m.alibaba.com/product/60726804792/China-Products-CNC-Paper-Corrugated-Cardboard.html?s=p
-CNC corrugated paper cutting and plotting machine.
+   CNC corrugated paper cutting and plotting machine.
 4.	https://www.machine-solution.com/Electric-Semi-Automatic-Cutters
-    Semi automatic programmable paper cutters.
+ Semi automatic programmable paper cutters.
+
+## **Information About Machines**
 
   |   Product   |   Objective   |   Constraints     | Function   |   Additional   |
   |-----|---|-----|--|--|
@@ -83,6 +104,8 @@ CNC corrugated paper cutting and plotting machine.
 | plc based paper cutting machine | it should provide full control over system using programming | It only runs by internal Geneva drives | It is fully automated system which uses electric sygnals from the end user to perform the tasks | It is more efficient than other paper cutting devices |
 | Arduino based paper cutting machine | Arduino based paper cutting machine | It works using command given by end user | It is automated machine in which command is received by the machine by the command written in the Arduino chip | It is used buy various industry to cut large sheets of paper in cost effective way |
 | 3-Axis paper cutting machine | It cuts the block of paper in 3 co-ordinate axis | it should be made with less cost | It uses servo motor to rotate the blade to cut in different directions | It uses servo motor to rotate the blade to cut in different directions | 
+
+## **Information About Components**
 
  | sr. no. | Components | cost |
    |-------|--------|-------|
@@ -97,6 +120,28 @@ CNC corrugated paper cutting and plotting machine.
 |10|Jumper wire|60|
 |11|12 V 2A Adapter|200|
 |12|7805 IC|15|
+
+## **Refrences**
+
+[1] https://www.alibaba.com/product-detail/Automatic-Box-Die-Cutting-Machine_303756158.html
+
+[2] https://is.alicdn.com/img/pb/408/521/373/373521408_817.jpg
+
+[3] https://www.google.com/urlsa=i&source=images&cd=&ved=&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DXkdeofKdjG4&psig=AOvVaw2eTubDLIELWVxY7uQjlqzS&ust=1548562608724679
+
+[4] https://www.globalsources.com/si/AS/Shenzhen-jindex/6008850885131/pdtl/Jindex-Continuous-Flatbed-Inkjet-Cutter/1134051097.htm
+
+[6] https://image.slidesharecdn.com/papercuttingrewindingmachine-projectreportsreesanghpghosh-130310011135-phpapp01/95/paper-cutting-rewinding-machine-project-report-sreesangh-p-ghosh-1-638.jpg?cb=1362878010
+
+
+[7] https://nevonprojects.com/wp-content/uploads/2017/03/paper-cutting-using-geneva-block-sm.jpg
+
+[8] https://www.youtube.com/watch?v=M6Vu3OT-UKg&feature=youtu.be
+
+[13] https://en.wikipedia.org/wiki/Arduino_Uno
+
+[14] https://en.wikipedia.org/wiki/Proximity_sensor
+
 
 
 
