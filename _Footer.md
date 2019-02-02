@@ -1,8 +1,11 @@
-2.Automatic paper cutting machine using Geneva mechanism!
+DIY PROJECTS.
+1.Paper cutting  and rewinding machine
+
+![paper-cut](https://image.slidesharecdn.com/papercuttingrewindingmachine-projectreportsreesanghpghosh-130310011135-phpapp01/95/paper-cutting-rewinding-machine-project-report-sreesangh-p-ghosh-1-638.jpg?cb=1362878010)
+
+2.Automatic paper cutting machine using Geneva mechanism
 ![paper-cut-image](https://nevonprojects.com/wp-content/uploads/2017/03/Automatic-Paper-Cutting-Using-Geneva-Mechanism.png)
 https://nevonprojects.com/automatic-paper-cutting-machine-using-geneva-mechanism/
-
-
 
 
 3.Arduino based paper cutting machine.[9].
