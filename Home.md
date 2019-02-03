@@ -4,6 +4,6 @@ Generally, scissors are used for simple paper cutting. It is a method which resu
 
 To resolve this problem, we are going to build a “cnc paper cutting machine” which will be rather easy to build but also work effectively during paper cutting.  It is cheap, strong, readily available, easily cut, joined, and formed. 
 
-In this machine a stepper motor is used to operate the machine in steps rather than to move continuously.A dc motor is used to cut the machines.
+In this machine ,a stepper motor is used to operate machine in steps rather than to move continuously. A dc motor is used to cut the machines.
 
 
