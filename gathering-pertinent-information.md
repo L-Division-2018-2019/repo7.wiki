@@ -1,14 +1,21 @@
-# ## **NEED STATEMENT-paper cutting machine** .
+#     #**NEED STATEMENT-paper cutting machine** .
 
 Generally,scissors are used for simple paper cutting. It is a method which results in wastage of papers because of mistakes such as wrong dimensions etc,and also even a simple cutting may take a long time. Hydraulic machines are also available for paper cutting. But it is used only for heavy paper cutting & sheet metal cutting in large industries and its cost is very high.
 
-To resolve this problem, we are going to build a “cnc paper cutting machine” which will be rather easy to build but also work effectively during paper cutting.  It is cheap, strong, readily available, easily cut, joined, and formed. 
 
-In this machine a stepper motor is used to operate the machine in steps rather than to move continuously.A dc motor is used to cut the machines.
 
-## **Existing solution to the above problem** ##
 
-**Automatic box die cutting machine**
+
+#    **OTHER DIY-PROJECTS**
+
+
+
+
+
+
+#    **Existing solution to the above problem** 
+
+## **Automatic box die cutting machine**
        
 Die Cutting Machine Is Adopt Programmable Controller, It Is Incorporated With Fully Automatic Feeding, Die-Cutting, Delivery, Obstacle Indicating, Checking And Measuring.
 
@@ -16,7 +23,7 @@ Die Cutting Machine Is Adopt Programmable Controller, It Is Incorporated With Fu
 
  Fig1. automatic box die cutting machine. 
 
-**Donek tools paper cutter** 
+## **Donek tools paper cutter** 
 
 Donek tools paper cutter machine with drag knife for cutting paper
 It uses servo motor and steeper motor to rotate the knife and for cutting the paper.
@@ -27,7 +34,7 @@ sa=i&source=images&cd=&ved=&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DXkde
 
 
 	
-**Jindex continuous flatbet inkjet cutter**
+## **Jindex continuous flatbet inkjet cutter**
 
 1.  " Automatic knife depth adapting system "
        Help to easily find best knife-depth value as change to new or different knife in a second fully automatically.
@@ -48,9 +55,9 @@ sa=i&source=images&cd=&ved=&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DXkde
 
 
 
-### **Description of components used**.
+#    **Description of components used**.
 
-**Arduino Mega 2.60**
+## **Arduino Mega 2.60**
 
 ![kn](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000067_featured_1_.jpg)
 
@@ -58,7 +65,7 @@ fig 3. Arudino Mega
 
 Arduino is one of the most widely used microcontroller chips and kits. Arduino boards have sets of digital and analogue input and output pins. These microcontrollers can be programmed for several purposes
 
-**Proximity Sensor**
+## **Proximity Sensor**
 
 ![skdgjke](http://www.dnatechindia.com/image/cache/catalog/ir%20proximity%20sensor..-500x500.jpg)
 
@@ -66,7 +73,7 @@ Arduino is one of the most widely used microcontroller chips and kits. Arduino b
 
 Proximity sensor emits an electromagnetic field and detects any disturbance in the field to check for obstacles nearby. The maximum distance that this sensor can detect is defined "nominal range". Some sensors have adjustments of the nominal range or means to report a graduated detection distance. Some know these processes as "thermosensation".
 
-**DC motor**
+## **DC motor**
 
 ![kjghekl](https://3l4sbp4ao2771ln0f54chhvm-wpengine.netdna-ssl.com/wp-content/uploads/2018/10/Maxon-Brushed-DC-Motor.jpg)
 
@@ -74,7 +81,7 @@ Proximity sensor emits an electromagnetic field and detects any disturbance in t
 
 A DC motor is a device that converts electrical energy into mechanical energy. It is of vital importance for the industry today and is also important for engineers to look into the working principle of DC motor.It runs on direct current power. It works on the principle of electromagnetism. It consists of a current carrying coil which rotates under the influence of an electromagnetic field
 
-**Switch**
+## **Switch**
 
 ![jfghe](https://p.globalsources.com/IMAGES/PDT/B1150638710/Honyone-illuminated-rocker-switch-10-250-12A-125V-AC-waterproof-rocker-switch-electric-switch.jpg)
     
