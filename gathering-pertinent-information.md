@@ -15,7 +15,7 @@ Generally,scissors are used for simple paper cutting. It is a method which resul
 
  ![jgkj](https://3.bp.blogspot.com/-9Hxs9obkKLM/V0sX_NA6q-I/AAAAAAAAC7Q/Tp6jy4IHZlgBLPdemdm_g3pjF52Tok7oQCLcB/s1600/Paper%2BCutting%2BAnd%2BRewinding%2BMachine%2BMechanical%2BProject.jpg) 
 
-fig 1.Paper Cutting And Rewinding Machine
+fig 1.Paper Cutting And Rewinding Machine[2]
 
 ## **Automatic paper cutting machine using Geneva Mechanism**
 
@@ -23,7 +23,7 @@ fig 1.Paper Cutting And Rewinding Machine
 
 ![fwkjhw.kjvh](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/6248244b0ffdb8c2b0174142f93bb1ed/large.png)  
 
-    fig 2. Automatic Paper Cutting Machine
+    fig 2. Automatic Paper Cutting Machine[1]
 
 ## **Plc Based Paper Cutting Machine**
 
@@ -33,7 +33,7 @@ fig 1.Paper Cutting And Rewinding Machine
 
 ![jhgfkjwhg](https://nevonprojects.com/wp-content/uploads/2018/08/Paper-Cutting-Machine-with-Geneva-Mechanism-using-PLC.jpg)
 
-   fig.3 PLC Based Paper cutting Machinne
+   fig.3 PLC Based Paper cutting Machinne[5]
 
 ## **Arduino based paper cutting machine**
 
@@ -41,7 +41,7 @@ It works using command given by end user. It is automated machine in which comma
 
    ![jhbmbjhv](https://blog.arduino.cc/wp-content/uploads/2018/06/Screen-Shot-2018-06-14-at-11.47.17-AM.png) 
 
-  fig.4 Arduino Based Paper Cutting Machine
+  fig.4 Arduino Based Paper Cutting Machine[1]
 
 
 
@@ -56,7 +56,7 @@ Die Cutting Machine Is Adopt Programmable Controller, It Is Incorporated With Fu
 
 ![fig 1](https://is.alicdn.com/img/pb/408/521/373/373521408_817.jpg)
 
- Fig1. automatic box die cutting machine. 
+ Fig1. automatic box die cutting machine[4] 
 
 ## **Donek tools paper cutter** 
 
@@ -88,7 +88,7 @@ It uses servo motor and steeper motor to rotate the knife and for cutting the pa
    
    ![](https://p.globalsources.com/IMAGES/PDT/B1134051097/Jindex-Continuous-Flatbed-Inkjet-Cutter.jpg)
    
-   fig 2.jindex comtinuous inkjet flatbet cutter.
+   fig 2.jindex comtinuous inkjet flatbet cutter[7]
 
 
 
