@@ -27,7 +27,7 @@ fig 1.Paper Cutting And Rewinding Machine[2]
 
     fig 2. Automatic Paper Cutting Machine[1]
 
-## **Plc Based Paper Cutting Machine**
+## **PLC Based Paper Cutting Machine**
 
  It provides full control over system using programming. It only runs by internal Geneva drives,it is fully automated 
  system which uses command signals from the end user to perform the tasks. It is more efficient than other paper 
@@ -43,7 +43,7 @@ It works using command given by end user. It is an automated machine in which a 
 
    ![jhbmbjhv](https://blog.arduino.cc/wp-content/uploads/2018/06/Screen-Shot-2018-06-14-at-11.47.17-AM.png) 
 
-  fig.4 Arduino Based Paper Cutting Machine[1]
+  fig.4 Arduino Based Paper Cutting Machine[2]
 
 
 
