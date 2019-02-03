@@ -1,4 +1,4 @@
-#     #**NEED STATEMENT-paper cutting machine** .
+# **NEED STATEMENT-paper cutting machine** .
 
 Generally,scissors are used for simple paper cutting. It is a method which results in wastage of papers because of mistakes such as wrong dimensions etc,and also even a simple cutting may take a long time. Hydraulic machines are also available for paper cutting. But it is used only for heavy paper cutting & sheet metal cutting in large industries and its cost is very high.
 
@@ -6,40 +6,64 @@ Generally,scissors are used for simple paper cutting. It is a method which resul
 
 
 
-#    **OTHER DIY-PROJECTS**
+# **OTHER DIY-PROJECTS**
+
+## **Paper Cutting And Rewinding Machine**
+
+   It has maximum efficency,it operates on more than 25 v voltage. It cuts and rewind the sheet automatically by using 
+      dc motor. It costs around 3000 rupees.
+
+ ![jgkj](https://3.bp.blogspot.com/-9Hxs9obkKLM/V0sX_NA6q-I/AAAAAAAAC7Q/Tp6jy4IHZlgBLPdemdm_g3pjF52Tok7oQCLcB/s1600/Paper%2BCutting%2BAnd%2BRewinding%2BMachine%2BMechanical%2BProject.jpg) 
+
+fig 1.Paper Cutting And Rewinding Machine
+
+## **Automatic paper cutting machine using Geneva Mechanism**
+
+ It consumes less power and cuts the paper in less time,it is small and portable machine works on principle of Geneva mechanism. This mechanism translates a continuous rotation into an intermittent rotary motion using an intermittent gear.
+
+![fwkjhw.kjvh](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/6248244b0ffdb8c2b0174142f93bb1ed/large.png)  
+
+    fig 2. Automatic Paper Cutting Machine
+
+## **Plc Based Paper Cutting Machine**
+
+ It provide full control over system using programming. It only runs by internal Geneva drives,it is fully automated 
+ system which uses command signals from the end user to perform the tasks. It is more efficient than other paper 
+ cutting devices.
+
+![jhgfkjwhg](https://nevonprojects.com/wp-content/uploads/2018/08/Paper-Cutting-Machine-with-Geneva-Mechanism-using-PLC.jpg)
+
+   fig.3 PLC Based Paper cutting Machinne
+
+## **Arduino based paper cutting machine**
+
+It works using command given by end user. It is automated machine in which command is received by the machine by the command written in the Arduino chip.It is used by various industry to cut large sheets of paper in most effective way in less time.
+
+   ![jhbmbjhv](https://blog.arduino.cc/wp-content/uploads/2018/06/Screen-Shot-2018-06-14-at-11.47.17-AM.png) 
+
+  fig.4 Arduino Based Paper Cutting Machine
 
 
-DIY PROJECTS.
-1.Paper cutting  and rewinding machine
-
-![paper-cut](https://image.slidesharecdn.com/papercuttingrewindingmachine-projectreportsreesanghpghosh-130310011135-phpapp01/95/paper-cutting-rewinding-machine-project-report-sreesangh-p-ghosh-1-638.jpg?cb=1362878010)
-
-2.Automatic paper cutting machine using Geneva mechanism
-![paper-cut-image](https://nevonprojects.com/wp-content/uploads/2017/03/Automatic-Paper-Cutting-Using-Geneva-Mechanism.png)
-https://nevonprojects.com/automatic-paper-cutting-machine-using-geneva-mechanism/
 
 
-3.Arduino based paper cutting machine.[9].
-This paper cutting machine is made using Arduino and nema 17 stepper motor with oled GUI.
 
 
-4.Plc based paper cutting machine.
+#    **Existing solution to the above problem** 
 
-https://www.youtube.com/watch?v=fz1Qfw5xuaY&feature=youtu.be.[10]
+## **Automatic box die cutting machine**
+       
+Die Cutting Machine Is Adopt Programmable Controller, It Is Incorporated With Fully Automatic Feeding, Die-Cutting, Delivery, Obstacle Indicating, Checking And Measuring.
 
-This mechanism is used here in Automatic Paper Cutting Machine , where an Internal Geneva drive, helps to run the whole system. Along with this mechanism the system also consist a “Programmable Logic Controller” or commonly known as “PLC”. The PLC being the industrial grade digital computer provide us the full operational control over the system with the help of programming, also it makes the system fully automated. These two components makes the Automatic Paper Cutting Machine efficient in it’s task and reliable very up to the mark.
+![fig 1](https://is.alicdn.com/img/pb/408/521/373/373521408_817.jpg)
 
+ Fig1. automatic box die cutting machine. 
 
-5.Cutting Veneer With The Donek Drag Knife or CNC Knife Cutting 
+## **Donek tools paper cutter** 
 
-.https://www.youtube.com/watch?v=1e0TeiY1uhM&feature=youtu.be[11]
+Donek tools paper cutter machine with drag knife for cutting paper
+It uses servo motor and steeper motor to rotate the knife and for cutting the paper.Cut nearly anything normally cut with a utility knife with the added speed and precision of CNC. Compatible with routers and spindles with a 1/2" collet. Maximum cutting depth 1/4" Minimum cut radius 1/8" for material 1/8" and thinner. Minimum cut radius for material between 1/8" and 1/4" equal to material thickness.
 
-6.Die cut machine.
-
-https://www.youtube.com/watch?v=1e0TeiY1uhM&feature=youtu.be[12]
-
-This small but mighty die cut machine is perfect for die cutting on the go.
-
+      ![hgfmhj](https://i0.wp.com/www.donektools.com/wp-content/uploads/2012/07/knife-in-router2.jpg)
 
 
 
@@ -61,11 +85,8 @@ Die Cutting Machine Is Adopt Programmable Controller, It Is Incorporated With Fu
 Donek tools paper cutter machine with drag knife for cutting paper
 It uses servo motor and steeper motor to rotate the knife and for cutting the paper.
 
-https://www.google.com/url?
 
-sa=i&source=images&cd=&ved=&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DXkdeofKdjG4&psig=AOvVaw2eTubDLIELWVxY7uQjlqzS&ust=1548562608724679
-
-
+https://discuss-assets.s3.amazonaws.com/37810a20b565eea64833c3c7bc8bc1f77dff383465a6_626x500.jpg
 	
 ## **Jindex continuous flatbet inkjet cutter**
 
@@ -90,7 +111,7 @@ sa=i&source=images&cd=&ved=&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DXkde
 
 #    **Description of components used**.
 
-## **Arduino Mega 2.60**
+## **Arduino Mega 2.56**
 
 ![kn](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000067_featured_1_.jpg)
 
