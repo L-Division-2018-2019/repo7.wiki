@@ -81,7 +81,7 @@ A boy in an upcoming  competition wants to show his talent by making his own pap
 
 * Cut the sheet of paper and add extra sheet in them.
 * It should be able to cut geometric shapes.
-* The machine should even clean the remaining sheet of paper.
+* The machine should even clean the remaining bits of paper.
 * Indicate once the cutting is finished.
 * User can feed the paper.
 
