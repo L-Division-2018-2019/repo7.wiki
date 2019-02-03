@@ -70,24 +70,8 @@ It uses servo motor and steeper motor to rotate the knife and for cutting the pa
 
 
 
-#    **Existing solution to the above problem** 
-
-## **Automatic box die cutting machine**
-       
-Die Cutting Machine Is Adopt Programmable Controller, It Is Incorporated With Fully Automatic Feeding, Die-Cutting, Delivery, Obstacle Indicating, Checking And Measuring.
-
-![fig 1](https://is.alicdn.com/img/pb/408/521/373/373521408_817.jpg)
-
- Fig1. automatic box die cutting machine. 
-
-## **Donek tools paper cutter** 
-
-Donek tools paper cutter machine with drag knife for cutting paper
-It uses servo motor and steeper motor to rotate the knife and for cutting the paper.
 
 
-https://discuss-assets.s3.amazonaws.com/37810a20b565eea64833c3c7bc8bc1f77dff383465a6_626x500.jpg
-	
 ## **Jindex continuous flatbet inkjet cutter**
 
 1.  " Automatic knife depth adapting system "
