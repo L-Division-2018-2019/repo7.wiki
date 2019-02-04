@@ -13,7 +13,7 @@ Generally,scissors are used for simple paper cutting. It is a method which resul
 ## **Paper Cutting And Rewinding Machine**
 
    It has maximum efficency,it operates on more than 25 v voltage. It cuts and rewind the sheet automatically by using 
-      dc motor. It costs around 3000 rupees.
+      dc motor. It costs around 45000 rupees.
 
  ![jgkj](https://3.bp.blogspot.com/-9Hxs9obkKLM/V0sX_NA6q-I/AAAAAAAAC7Q/Tp6jy4IHZlgBLPdemdm_g3pjF52Tok7oQCLcB/s1600/Paper%2BCutting%2BAnd%2BRewinding%2BMachine%2BMechanical%2BProject.jpg) 
 
