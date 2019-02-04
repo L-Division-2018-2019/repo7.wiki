@@ -39,7 +39,7 @@ fig 1.Paper Cutting And Rewinding Machine[2]
 
 ## **Arduino based paper cutting machine**
 
-It works using command given by end user. It is an automated machine in which a command is received by the machine by the command written in the Arduino chip . It is used by various industry to cut large sheets of paper in most effective way in less time.
+It works using command given by end user. It is an automated machine in which a command is received by the machine by the command written in the Arduino chip .It is used by various industries to cut large sheets of paper in most effective way in less time.
 
    ![jhbmbjhv](https://blog.arduino.cc/wp-content/uploads/2018/06/Screen-Shot-2018-06-14-at-11.47.17-AM.png) 
 
