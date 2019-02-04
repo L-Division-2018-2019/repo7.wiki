@@ -49,7 +49,6 @@ It works using command given by end user. It is an automated machine in which a 
 
 
 
-
 #    **Existing solution to the above problem** 
 
 ## **Automatic box die cutting machine**
@@ -66,7 +65,6 @@ Donek tools paper cutter machine with drag knife for cutting paper
 It uses servo motor and steeper motor to rotate the knife and for cutting the paper . Cut nearly anything normally cut with a utility knife with the added speed and precision of CNC. Compatible with routers and spindles with a 1/2" collet. Maximum cutting depth 1/4" Minimum cut radius 1/8" for material 1/8" and thinner. Minimum cut radius for material between 1/8" and 1/4" equal to material thickness.
 
 https://www.cnccookbook.com/wp-content/uploads/2015/03/DragKnife1.jpg
-
 
 
 
