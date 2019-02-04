@@ -142,7 +142,7 @@ It is used to on and off the motor and to break the circuit.
 
   |   Product   |   Objective   |   Constraints     | Function   |   Additional   |
   |-----|---|-----|--|--|
-   |Paper cutting and rewinding machine | It has maximum efficency| It operates on more than 25 volts | It cuts and rewind the sheet automatically by using dc motor | It costs around 3000 rupees | 
+   |Paper cutting and rewinding machine | It has maximum efficency| It operates on more than 25 volts | It cuts and rewind the sheet automatically by using dc motor | It costs around 45000 rupees | 
 |Automatic paper cutting machine using Geneva Mechanism |  It must consumes less power and should cut the paper in less time |  It must consumes less power and should cut the paper in less time | it is small and portable machine works on principle of Geneva mechanism | This mechanism translates a continuous rotation into an intermittent rotary motion using an intermittent gear |
 | plc based paper cutting machine | it should provide full control over system using programming | It only runs by internal Geneva drives | It is fully automated system which uses electric sygnals from the end user to perform the tasks | It is more efficient than other paper cutting devices |
 | Arduino based paper cutting machine | Arduino based paper cutting machine | It works using command given by end user | It is automated machine in which command is received by the machine by the command written in the Arduino chip | It is used buy various industry to cut large sheets of paper in cost effective way |
