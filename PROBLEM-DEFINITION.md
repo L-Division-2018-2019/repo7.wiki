@@ -26,13 +26,13 @@ Do the machine have any power backup?|functions
 
 Observation  | Requirements
 -|-
-Design | We can use a mechanism where it can change the paper sheet and feed paper sheet  using different programming techniques.
-Run for 5 minutes | Store paper sufficient for 5 minutes.
+Design perspective| the machine should be able to run for a long time and it automatically rewinds the next paper automatically.
+Durability and portability| The should be durable for a long time and it should be portable.
 Geometric  | Programmed for all geometric shapes.
-Clean | We can add a brush and move it all over the performing area so that it cleans the remaining bits of paper .
-Choose paper | Add switches and input the required for cutting.
-Indicator | LED are used to indicate once the cutting is completed.
-
+Based on what kind of people(techie/nontechie) can use it|It should not be much complex to use.
+Stability|As the machine is running for a long time it should be stable.
+Based on how much interaction it should have| The machine should have less human interaction and more computerised as much as possible.
+Based on the safety of user | As the machine will be running on electricity and is will have blades so it must be shock proof and safe to use.
 ## Client‘s objectives:
 
 * It should be able to use multiple commands.
