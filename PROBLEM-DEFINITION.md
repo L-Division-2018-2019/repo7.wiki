@@ -5,25 +5,23 @@ A boy in an upcoming  competition wants to show his talent by cutting sheet of p
 ### Client Name: Kaushik Mallibhat.
 #  Questions to Clients
 
-Questions | Answers | Category
--|-|-
-How many sheet of paper should it be able to handle? | It should handle multiple sheets |objective
-How many sheet does it able to cut? | It should cut 3-4 papers |objective
-Should the machine be portable? | Yes, the machine should be portable |objective
-Will the client feed the paper to machine? | It, depends on different situation |objective
-How much paper sheet should the machine store? | As, much as possible it should store. |objective
-How long should the machine be able to run? | The machine should be able to run for 1 hour. |objective
-What size of the design should the machine cut? | The machine cut 33 X 22 cm of design |constraints
-Should the machine be stationary or have movement? | Yes, the machine should be stationery |constraints
-What is the budget of the machine? | The machine should be Rs. 4000 |constraints
-How many paper sheet should it store? | It should be able to store 3-4 paper sheet |constraints
-What should be the weight of the machine? | The machine should be within 3 kg’s | constraints
-Should the machine even add paper sheet for cutting? | It should add paper sheet in them. |functions
-What kind of design should it be able to cut? | It should be able to cut linearly |functions
-Should the machine even clean the remaining bits of paper? | Yes, The machine should even clean bits of paper|functions
-Will the user be able to feed the sheet of paper? | It, depends on different situation. |functions
-Will the machine indicate after the completion of cutting? | A led will grow once the cutting is done|functions
-
+Questions |  Category
+-|-
+How many sheet does it able to cut?  |objective
+What should be the deadline of the machine completion?|objective
+Does the machine be portable? | objective
+what kind of people can use this machine?|objective
+Do the machine will be safe for use? |objective
+How much paper sheet should the machine store? |objective
+How long do the machine be able to run in a day? | objective
+What size of the paper the machine can cut? | constraints
+how much space should the machine needed? | constraints
+What should be the budget of the machine? | constraints
+How many paper sheet should it store at one time? | constraints
+What should be the weight of the machine? |  constraints
+Do the machine even clean itself after cutting the paper? | functions
+Do the machine indicate after the completion of cutting? | functions
+Do the machine have any power backup?|functions
 #  Observation and Literature survey
 
 Observation  | Requirements
