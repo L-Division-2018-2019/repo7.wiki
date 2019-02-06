@@ -42,7 +42,7 @@ size of the paper |The machine should be big enough to cut atleast an A4 size pa
 * it should be durable.
 * it should be easy to use.
 * it should be wireless controlled.
-* The machine can cut atleast in 3-4 design.
+* The machine can cut atleast 3-4 design.
 
 ### Pair-wise comparison Table
 
