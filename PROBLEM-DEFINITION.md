@@ -26,39 +26,41 @@ Do the machine have any power backup?|functions
 
 Observation  | Requirements
 -|-
-Design perspective| the machine should be able to run for a long time and it automatically rewinds the next paper automatically.
-Durability and portability| The should be durable for a long time and it should be portable.
-Geometric  | Programmed for all geometric shapes.
-Based on what kind of people(techie/nontechie) can use it|It should not be much complex to use.
-Stability|As the machine is running for a long time it should be stable.
+Design perspective| the machine should be able to run for a long time and it rewinds the next paper automatically .
+Durability and portability| The should be durable for a long time and it should be light enough so that it can be portable.
+Freedom of movement  | Programmed for all geometric shapes.
+Based on what kind of people(techie/non-techie) can use it|It should not be much complex to use.
+Stability|As the machine is running for a long time it should be stable and less noisy as much as possible.
 Based on how much interaction it should have| The machine should have less human interaction and more computerised as much as possible.
 Based on the safety of user | As the machine will be running on electricity and is will have blades so it must be shock proof and safe to use.
+size of the paper |The machine should be big enough to cut atleast an A4 size papaer.
 ## Client‘s objectives:
 
-* It should be able to use multiple commands.
-* It should be able to cut in 3-4 designs.
-* It will able to perform smoothly.
-* Machine should be portable.
-* Store more sheet of paper.
-* The machine should be able to run for 1 hour.
+* The machine should be stable.
+* It should be light weight.
+* it should be safe.
+* it should be durable.
+* it should be easy to use.
+* it should be wireless controlled.
+* The machine can cut atleast in 3-4 design.
 
 ### Pair-wise comparison Table
 
-Objectives | multiple cutting | 3-4 designs cutting | smooth edge cutting | portable | Storage| Run for 1 Hr
+Objectives | Durable | 3-4 designs cutting | Safe | portable |wireless control | stable
 -|-|-|-|-|-|-
-multiple cutting | *** | 0 | 0 | 1 | 1 | 0
-3-4 designs | 1 | *** | 0 | 1 | 1 | 1
-smooth edge cutting | 1 | 1 | *** | 1 | 0 | 1
+durable | *** | 1 | 0 | 1 | 1 | 1
+3-4 designs | 0 | *** | 0 | 1 | 0 | 1
+safe| 1 | 1 | *** | 1 | 1 | 1
 portable | 0 | 0 | 0 | *** | 0 | 0
-Storage | 0 | 0 | 1 | 1 | *** | 5 minutes
-
+wireless control| 0 | 1 | 0 | 1 | *** | 1
+stable| 0 | 0 | 0 | 1 | 0 | ***
 ##  Ranking the Objectives
 
-* 3-4 designs cutting
-* Smooth edge cutting
-* Run for 1 Hr
-* Store
-* Multiple cutting
+* Safe
+* Durable
+* Wireless control
+* 3-4 design cutting
+* Stable
 * Portable
 
 # Version 1.1
