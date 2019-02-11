@@ -38,11 +38,10 @@ size of the paper |The machine should be big enough to cut atleast an A4 size pa
 
 * The machine should be stable.
 * It should be light weight.
-* it should be safe.
-* it should be durable.
+* it should be withstand vibration.
+* it should be well insulated.
 * it should be easy to use.
-* it should be wireless controlled.
-* The machine can cut atleast 3-4 design.
+
 
 ### Pair-wise comparison Table
 
@@ -58,8 +57,6 @@ stable| 0 | 0 | 0 | 1 | 0 | ***
 
 * Safe
 * Durable
-* Wireless control
-* 3-4 design cutting
 * Stable
 * Portable
 
@@ -70,10 +67,8 @@ A boy in an upcoming  competition wants to show his talent of making his own pap
 ## Identifying constraint.
 
 * The machine should cost 4000.
-* The machine cuts 33 X 22 cm of design 
-* It should not exceed 3kgs of weight.
-* It should be able to store 3-4 sheet of paper.
-* The machine should be stationery.
+* The machine cuts 21x29.7(A4)sq cm size sheet.
+* The machine can cut gsm ranging between 80 to 150.
 
 #  Version 1.2
 
@@ -81,12 +76,10 @@ A boy in an upcoming  competition wants to show his talent by making his own pap
 
 ## Identifying functions
 
-* Cut the sheet of paper and add extra sheet in them.
-* It should be able to cut geometric shapes.
+* Cuts the geometric shape such as triangular ,rectangular ,square, circular.
+* Indicate once cutting is finished.
 * The machine should even clean the remaining bits of paper.
-* Indicate once the cutting is finished.
-* User can feed the paper.
-
+* Automatically rolls the next paper.
 # Version 1.3
 
 A boy in an upcoming  competition wants to show his talent by making his own paper cutting machine, by cutting 3-4 designs on a smooth surface for 1 Hr by storing and using multiple sheet of paper and it should be easy to carry. The machine should be able to cut 33 X 22 cm design dimensions by using 3-4 sheet of paper and the machine should be stationary and it should weigh less than 3 kgs and it should cost Rs. 4000. The machine should cut geometric shapes and add sheet in them by asking the user and even clean the remaining bits of paper and it should indicate once the machine finishes
