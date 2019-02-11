@@ -33,7 +33,7 @@ Based on what kind of people(techie/non-techie) can use it|It should not be much
 Stability|As the machine is running for a long time it should be stable and less noisy as much as possible.
 Based on how much interaction it should have| The machine should have less human interaction and more computerised as much as possible.
 Based on the safety of user | As the machine will be running on electricity and is will have blades so it must be shock proof and safe to use.
-size of the paper |The machine should be big enough to cut atleast an A4 size papaer.
+size of the paper |The machine should be big enough to cut atleast an A4 size paper.
 ## Client‘s objectives:
 
 * The machine should be stable.
@@ -62,18 +62,17 @@ stable| 0 | 0 | 0 | 1 | 0 | ***
 
 # Version 1.1
 
-A boy in an upcoming  competition wants to show his talent of making his own paper cutting machine, by cutting 3-4 designs on a  surface for 1 Hr by storing and using multiple multiple sheet and it should be easy to carry. 
+A boy in an upcoming  competition wants to show his talent of making his own paper cutting machine, by cutting 3-4 designs on a  surface for atleast 1 Hr by storing and using multiple multiple sheet and it should be easy to carry. 
 
 ## Identifying constraint.
 
 * The machine should cost 4000.
-* The machine cuts 21x29.7(A4)sq cm size sheet.
+* The machine cuts 21 x 29.7 (A 4)sq cm size sheet.
 * The machine can cut gsm ranging between 80 to 150.
 
 #  Version 1.2
 
-A boy in an upcoming  competition wants to show his talent by making his own paper cutting machine, by cutting 3-4 designs on a smooth surface for 1 Hr by storing and using multiple sheet of paper and it should be easy to carry. The machine should be able to cut 33 X 22 cm design dimensions by using 3-4 sheet of paper and the machine should be stationary and it should weigh less than 3 kgs and it should cost Rs. 4000. 
-
+A boy in an upcoming  competition wants to show his talent by making his own paper cutting machine, by cutting 3-4 geometric designs on a smooth surface for atleast 1 Hr by storing and using multiple sheet of paper and it should be easy to carry. The machine should be able to cut 22 X 29.7 sq cm  dimensions.
 ## Identifying functions
 
 * Cuts the geometric shape such as triangular ,rectangular ,square, circular.
@@ -82,7 +81,7 @@ A boy in an upcoming  competition wants to show his talent by making his own pap
 * Automatically rolls the next paper.
 # Version 1.3
 
-A boy in an upcoming  competition wants to show his talent by making his own paper cutting machine, by cutting 3-4 designs on a smooth surface for 1 Hr by storing and using multiple sheet of paper and it should be easy to carry. The machine should be able to cut 33 X 22 cm design dimensions by using 3-4 sheet of paper and the machine should be stationary and it should weigh less than 3 kgs and it should cost Rs. 4000. The machine should cut geometric shapes and add sheet in them by asking the user and even clean the remaining bits of paper and it should indicate once the machine finishes
+A boy in an upcoming  competition wants to show his talent by making his own paper cutting machine, by cutting 3-4 designs on a smooth surface for 1 Hr by storing and using multiple sheet of paper and it should be easy to carry. The machine should be able to cut 21 x 29.7 sq cm of dimension  and the machine should be stable and the weight should not exceed 3 KG and the cost should not exceed RS 4000. The machine should cut geometric shapes such as circular, rectangular,triangular and square shape.The machine will rolls the next paper after it finishes the cutting ,clean the remaining bits of paper and it should indicate once the cutting is finish.
 
 
  
