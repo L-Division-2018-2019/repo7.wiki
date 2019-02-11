@@ -1,7 +1,7 @@
 #  Need Statement
 A boy in an upcoming  competition wants to show his talent by cutting sheet of paper by his own paper cutting machine.
 
-### Designers Names: Rajnish Pandey , Rohit Kumar,  Sharan,  Louis Paul. 
+### Designers Names: Rajnish Pandey , Rohit Kumar,  Sharan ,  Louis Paul. 
 ### Client Name: Kaushik Mallibhat.
 #  Questions to Clients
 
@@ -62,7 +62,7 @@ stable| 0 | 0 | 0 | 1 | 0 | ***
 
 # Version 1.1
 
-A boy in an upcoming  competition wants to show his talent of making his own paper cutting machine, by cutting 3-4 designs on a  surface for atleast 1 Hr by storing and using multiple multiple sheet and it should be easy to carry. 
+To design a paper cutting machine which cuts 3-4 designs on a  surface for atleast 3 Hr by storing and using  multiple sheet and it should be easy to carry. 
 
 ## Identifying constraint.
 
@@ -72,16 +72,17 @@ A boy in an upcoming  competition wants to show his talent of making his own pap
 
 #  Version 1.2
 
-A boy in an upcoming  competition wants to show his talent by making his own paper cutting machine, by cutting 3-4 geometric designs on a smooth surface for atleast 1 Hr by storing and using multiple sheet of paper and it should be easy to carry. The machine should be able to cut 22 X 29.7 sq cm  dimensions.
+Making a paper cutting machine which cuts 3-4 geometric designs such as square,circular, rectangular on a smooth surface for atleast 3 Hr by storing and using multiple sheet of paper and it should be easy to carry. The machine should be able to cut 22 X 29.7 (A 4) sq cm  dimensions.
 ## Identifying functions
 
 * Cuts the geometric shape such as triangular ,rectangular ,square, circular.
 * Indicate once cutting is finished.
 * The machine should even clean the remaining bits of paper.
-* Automatically rolls the next paper.
+
+
 # Version 1.3
 
-A boy in an upcoming  competition wants to show his talent by making his own paper cutting machine, by cutting 3-4 designs on a smooth surface for 1 Hr by storing and using multiple sheet of paper and it should be easy to carry. The machine should be able to cut 21 x 29.7 sq cm of dimension  and the machine should be stable and the weight should not exceed 3 KG and the cost should not exceed RS 4000. The machine should cut geometric shapes such as circular, rectangular,triangular and square shape.The machine will rolls the next paper after it finishes the cutting ,clean the remaining bits of paper and it should indicate once the cutting is finish.
+To design a paper cutting machine which cuts 3-4 designs on a smooth surface for at least 3 Hr by storing and using multiple sheet of paper and it should be easy to carry. The machine should be able to cut 21 x 29.7 sq cm of dimension  and the machine should be stable and the weight should not exceed 3 KG and the cost should not exceed RS 4000. The machine should cut geometric shapes such as circular, rectangular,triangular and square shape.The machine should clean the remaining bits of paper and it should indicate once the cutting is finish.
 
 
  
