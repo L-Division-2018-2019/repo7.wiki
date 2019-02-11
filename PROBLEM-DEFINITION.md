@@ -82,7 +82,7 @@ Making a paper cutting machine which cuts 3-4 geometric designs such as square,c
 
 # Version 1.3
 
-To design a paper cutting machine which cuts 3-4 designs on a smooth surface for at least 3 Hr by storing and using multiple sheet of paper and it should be easy to carry. The machine should be able to cut 21 x 29.7 sq cm of dimension  and the machine should be stable and the weight should not exceed 3 KG and the cost should not exceed RS 4000. The machine should cut geometric shapes such as circular, rectangular,triangular and square shape.The machine should clean the remaining bits of paper and it should indicate once the cutting is finish.
+Design a paper cutting machine which can cut predefined geometric shapes such as circular, rectangular,triangular and square shape on a A4 sheets of paper (21 x 29.7 sq cm). It should be able to continuously work for atleast 3 hours with throughput of 1 design/minute. Machine should be portable (Weight of 3 kgs), cost should not exceed RS 4000 and should be able to withstand vibrations. Machine should have provision to store multiple sheets of paper.The machine should be able to clean the remaining bits of paper and should indicate the user once the cutting operation is completed.
 
 
  
