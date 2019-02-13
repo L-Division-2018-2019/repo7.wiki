@@ -10,8 +10,8 @@ Questions |  Category
 How many sheet does it able to cut?  |objective
 What should be the deadline of the machine completion?|objective
 Does the machine be portable? | objective
-what kind of people can use this machine?|objective
-Do the machine will be safe for use? |objective
+What kind of people can use this machine?|objective
+Will the machine be safe for use? |objective
 How much paper sheet should the machine store? |objective
 How long do the machine be able to run in a day? | objective
 What size of the paper the machine can cut? | constraints
