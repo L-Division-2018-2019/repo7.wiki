@@ -26,7 +26,7 @@ Steps|User Actions | system behavior|
 2||Accept design and generate code|
 3||Upload the code|
 
-### Drawing
+### Cutting
 Steps|User Actions | system behavior|
 -|-|-|
 1| Enter the required design||
