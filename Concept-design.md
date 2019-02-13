@@ -47,7 +47,11 @@ Steps|User Actions | system behavior|
 2|Input if cleaning is required||
 3||Accepts input|
 4||Cleans the remaining bits of paper|
+# **FUNCTIONAL TREE**
+
 
 # **GLASS BOX REPRESENTATION**
+![screenshot 8](https://user-images.githubusercontent.com/46972111/52734269-c0805780-2fea-11e9-8ff5-26c50748b2e6.png)
+
 
 
