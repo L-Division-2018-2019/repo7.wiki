@@ -12,18 +12,3 @@
 
 
 
-#       user interaction and system behaviour.
-
-
-
-
-
-1.loading the paper
-
-sr.no|user action|system action
--|-|-
-1| |
-2| |
-3| |
-
-2.
