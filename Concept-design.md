@@ -1,8 +1,14 @@
+# **PROBLEM DEFINITION**
+   To design a paper cutting machine which cuts 3-4 designs on a  surface for atleast 3 Hr by storing and using  multiple 
+    sheet and it should be easy to carry. 
+# **BLACK BOX**
+
+
 #       Functions 
 
 ## The main functions of the paper cutting machine are following.
 
-1.To cut geometric sheets.
+1.To cut in predefined geometric sheets.
 
 2.Indicate after cutting is finished.
 
