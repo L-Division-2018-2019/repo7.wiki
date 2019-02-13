@@ -1,7 +1,7 @@
 #  Need Statement
 A boy in an upcoming  competition wants to show his talent by cutting sheet of paper by his own paper cutting machine.
 
-### Designers Names: Rajnish Pandey , Rohit Kumar,  Sharan ,  Louis Paul. 
+### Designers Names: Rajnish Pandey , Rohit Kumar,  Louis Paul ,Sharan . 
 ### Client Name: Kaushik Mallibhat.
 #  Questions to Clients
 
