@@ -48,6 +48,8 @@ Steps|User Actions | system behavior|
 3||Accepts input|
 4||Cleans the remaining bits of paper|
 # **FUNCTIONAL TREE**
+![screenshot 10](https://user-images.githubusercontent.com/46972111/52736550-1d324100-2ff0-11e9-80db-0820b357729a.png)
+
 
 
 # **GLASS BOX REPRESENTATION**
