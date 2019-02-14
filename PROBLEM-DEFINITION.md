@@ -28,7 +28,7 @@ Observation  | Requirements
 -|-
 Design perspective| the machine should be able to run for a long time and it rewinds the next paper automatically .
 Durability and portability| The should be durable for a long time and it should be light enough so that it can be portable.
-Freedom of movement  | Programmed for all geometric shapes.
+Freedom of movement  | Programmed for predefined geometric shapes.
 Based on what kind of people(techie/non-techie) can use it|It should not be much complex to use.
 Stability|As the machine is running for a long time it should be stable and less noisy as much as possible.
 Based on how much interaction it should have| The machine should have less human interaction and more computerised as much as possible.
@@ -72,17 +72,17 @@ To design a paper cutting machine which cuts 3-4 designs on a  surface for atlea
 
 #  Version 1.2
 
-Making a paper cutting machine which cuts 3-4 geometric designs such as square,circular, rectangular on a smooth surface for atleast 3 Hr by storing and using multiple sheet of paper and it should be easy to carry. The machine should be able to cut 22 X 29.7 (A 4) sq cm  dimensions.
+Making a paper cutting machine which cuts 3-4 geometric designs such as square, rectangular on a smooth surface for atleast 3 Hr by storing and using multiple sheet of paper and it should be easy to carry. The machine should be able to cut 22 X 29.7 (A 4) sq cm  dimensions.
 ## Identifying functions
 
-* Cuts the geometric shape such as triangular ,rectangular ,square, circular.
+* Cuts the geometric shape such as triangular ,rectangular ,square.
 * Indicate once cutting is finished.
 * The machine should even clean the remaining bits of paper.
 
 
 # Version 1.3
 
-Design a paper cutting machine which can cut predefined geometric shapes such as circular, rectangular,triangular and square shape on a A4 sheets of paper (21 x 29.7 sq cm). It should be able to continuously work for atleast 3 hours with throughput of 1 design/minute. Machine should be portable (Weight of 3 kgs), cost should not exceed Rs 4000 and should be able to withstand vibrations. Machine should have provision to store multiple sheets of paper.The machine should be able to clean the remaining bits of paper and should indicate the user once the cutting operation is common.
+Design a paper cutting machine which can cut predefined geometric shapes such as  rectangular,triangular and square shape on a A4 sheets of paper (21 x 29.7 sq cm). It should be able to continuously work for atleast 3 hours with throughput of 1 design/minute. Machine should be portable (Weight of 3 kgs), cost should not exceed Rs 4000 and should be able to withstand vibrations. Machine should have provision to store multiple sheets of paper.The machine should be able to clean the remaining bits of paper and should indicate the user once the cutting operation is common.
 
 
  
