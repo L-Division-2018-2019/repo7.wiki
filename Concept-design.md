@@ -4,17 +4,16 @@
 # **BLACK BOX**
 ![screenshot 5](https://user-images.githubusercontent.com/46972111/52733822-b9a51500-2fe9-11e9-98f5-762b57ca0d33.png)
 
-#       Functions 
+# **Functions** 
 
-## The main functions of the paper cutting machine are following.
+## **The main functions of the paper cutting machine are following**
 
 1.To cut in predefined geometric sheets.
 
 2.Indicate after cutting is finished.
 
-3.Automatically clean the remaining paper.
+3. clean the remaining bits of paper if required.
 
-4.Automatically roll the next paper to cut.
 
 # User interaction System
 ### Storage
