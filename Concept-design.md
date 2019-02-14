@@ -1,5 +1,5 @@
 # **PROBLEM DEFINITION**
-   Design a paper cutting machine which cuts 3-4 designs on a  surface for atleast 3 Hr by storing and using  multiple 
+   Design a paper cutting machine which cuts 3-4 predefined geometric designs on a  surface for atleast 3 Hr by storing and using  multiple 
     sheet and it should be easy to carry. 
 # **BLACK BOX**
 ![screenshot 5](https://user-images.githubusercontent.com/46972111/52733822-b9a51500-2fe9-11e9-98f5-762b57ca0d33.png)
