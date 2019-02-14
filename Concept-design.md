@@ -8,7 +8,7 @@
 
 ## **The main functions of the paper cutting machine are following**
 
-1.To cut in predefined geometric sheets.
+1.To cut in predefined geometric shapes.
 
 2.Indicate after cutting is finished.
 
