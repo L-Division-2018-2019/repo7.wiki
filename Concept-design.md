@@ -12,7 +12,7 @@
 
 2.Indicate after cutting is finished.
 
-3. clean the remaining bits of paper if required.
+3.clean the remaining bits of paper if required.
 
 
 # User interaction System
