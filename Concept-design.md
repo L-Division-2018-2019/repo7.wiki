@@ -56,3 +56,6 @@ Steps|User Actions | system behavior|
 
 
 # **MORPHOLOGICAL CHART**
+FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4
+-|-|-|-
+
