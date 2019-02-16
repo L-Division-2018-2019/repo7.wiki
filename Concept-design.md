@@ -12,7 +12,7 @@
 
 2.Indicate after cutting is finished.
 
-3.clean the remaining bits of paper.
+3.clean the remaining bits of paper if required.
 
 
 # User interaction System
@@ -55,7 +55,10 @@ Steps|User Actions | system behavior|
 ![screenshot 8](https://user-images.githubusercontent.com/46972111/52734269-c0805780-2fea-11e9-8ff5-26c50748b2e6.png)
 
 
-# **MORPHOLOGICAL CHART**
-FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4
--|-|-|-
+###  MORPHOLOGICAL CHART**
+
+FUNCTIONS | MEAN 1 | MEAN 2 | MEAN 3 | MEAN 4
+-|-|-|-|-
+
+
 
