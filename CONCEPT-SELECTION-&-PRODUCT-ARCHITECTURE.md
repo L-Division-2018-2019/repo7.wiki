@@ -11,10 +11,10 @@
 
 |Objectives| Weight-age|
 |-|-|
-|stable|9|
-|Withstand Vibration|7|
-|Light Weight|5|
-|Insulated|4|
+|stable|7|
+|safety|9|
+|Light Weight|6|
+|Insulated|8|
 |Easy to use|5|
 
 #   PUGH CHART
@@ -24,6 +24,9 @@ objective|design1|design2|design3|design
 Insulated||||
 stability||||
 lightweight||||
+safety||||
+easy to use||||
+
 
 
 
