@@ -17,6 +17,16 @@
 |Insulated|4|
 |Easy to use|5|
 
+#   PUGH CHART
+
+objective|design1|design2|design3|design
+-|-|-|-|-
+Insulated||||
+stability||||
+lightweight||||
+
+
+
 # Justification : 
 
 ### 1] Design idea 1: 
