@@ -69,7 +69,21 @@ movement(blades)|-|-|-|-
 connectivity|wifi|bluetooth|-|-
 coding platform|arduino![arduino](https://user-images.githubusercontent.com/46211619/52909911-9f9f5700-32b5-11e9-9cac-7f3e233ca5c5.jpg)|raspberry-pi![450px-raspberry_pi_3_b _ 39906369025](https://user-images.githubusercontent.com/46211619/52909923-e1c89880-32b5-11e9-99ae-576d29e17e54.png)|-|-
 
+#   CONCEPT DESIGN
 
+design no. 1
+
+
+
+design no.2
+
+
+
+design no. 3
+
+
+
+design no. 4
 
 
 
