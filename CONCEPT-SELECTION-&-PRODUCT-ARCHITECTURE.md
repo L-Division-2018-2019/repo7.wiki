@@ -9,7 +9,7 @@
 
 ## Weight-age of stated objectives
 
-|Objectives| weight-age|
+|Objectives| Weight-age|
 |-|-|
 |stable|9|
 |Withstand Vibration|7|
