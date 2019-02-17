@@ -60,13 +60,14 @@ Steps|User Actions | system behavior|
 
 FUNCTIONS | MEAN 1 | MEAN 2 | MEAN 3 | MEAN 4
 -|-|-|-|-
+indication|beep sound|bulb glowing|message on screen|-
 storage|manually placing paper|geneve mechanism|automatic roller mechanism to add paper(e.g. printer)|-
 cutting|blade cutting|scissor|laser cutting|-|-
 cleaning|-|-|-|-
 design input|remote control|manual|automated|-
 movement(blades)|-|-|-|-
 connectivity|wifi|bluetooth|-|-
-coding platform|arduno|raspberry pi|-|-
+coding platform|arduino|raspberry-pi|-|-
 
 
 
