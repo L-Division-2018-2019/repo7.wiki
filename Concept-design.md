@@ -60,8 +60,8 @@ Steps|User Actions | system behavior|
 
 FUNCTIONS | MEAN 1 | MEAN 2 | MEAN 3 | MEAN 4
 -|-|-|-|-
-indication|beep sound|bulb glowing|message on screen|-
-storage|manually placing paper|geneve mechanism|automatic roller mechanism to add paper(e.g. printer)|-
+indication|beep sound![beep](https://user-images.githubusercontent.com/46211619/52909323-f5233600-32ac-11e9-88f8-dca31d52e5ac.jpg)|bulb glowing![led bulb](https://user-images.githubusercontent.com/46211619/52909343-53e8af80-32ad-11e9-9dcc-ae0709c56206.jpg)|message on screen![message](https://user-images.githubusercontent.com/46211619/52909380-a6c26700-32ad-11e9-8dee-dfa9f51f453a.jpg)|-
+storage|manually placing paper|geneve mechanism![240px-geneva_mechanism_6spoke_animation](https://user-images.githubusercontent.com/46211619/52909465-b7bfa800-32ae-11e9-9520-cb46b0285a97.gif)|automatic roller mechanism to add paper(e.g. printer)|-
 cutting|blade cutting|scissor|laser cutting|-|-
 cleaning|-|-|-|-
 design input|remote control|manual|automated|-
