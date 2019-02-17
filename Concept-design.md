@@ -1,6 +1,7 @@
 # **PROBLEM DEFINITION**
-   Design a paper cutting machine which cuts 3-4 predefined geometric designs on a  surface for atleast 3 Hr by storing and using  multiple 
-    sheet and it should be easy to carry. 
+   Design a paper cutting machine which can cut predefined geometric shapes such as rectangular,triangular and square shape on a A4 sheets of paper (21 x 29.7 sq cm). It should be able to continuously work for atleast 3 hours with throughput of 1 design/minute. Machine should be portable (Weight of 3 kgs), cost should not exceed Rs 4000 and should be able to withstand vibrations. Machine should have provision to store multiple sheets of paper.The machine should be able to clean the remaining bits of paper and should indicate the user once the cutting operation is common.
+
+ 
 # **BLACK BOX**
 ![screenshot 5](https://user-images.githubusercontent.com/46972111/52733822-b9a51500-2fe9-11e9-98f5-762b57ca0d33.png)
 
@@ -59,6 +60,15 @@ Steps|User Actions | system behavior|
 
 FUNCTIONS | MEAN 1 | MEAN 2 | MEAN 3 | MEAN 4
 -|-|-|-|-
+storage|manually placing paper|geneve mechanism|automatic roller mechanism to add paper(e.g. printer)|-
+cutting|blade cutting|scissor|laser cutting|-|-
+cleaning|-|-|-|-
+design input|remote control|manual|automated|-
+movement(blades)|-|-|-|-
+connectivity|wifi|bluetooth|-|-
+coding platform|arduno|raspberry pi|-|-
+
+
 
 
 
