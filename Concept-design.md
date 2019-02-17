@@ -61,13 +61,13 @@ Steps|User Actions | system behavior|
 FUNCTIONS | MEAN 1 | MEAN 2 | MEAN 3 | MEAN 4
 -|-|-|-|-
 indication|beep sound![beep](https://user-images.githubusercontent.com/46211619/52909323-f5233600-32ac-11e9-88f8-dca31d52e5ac.jpg)|bulb glowing![led bulb](https://user-images.githubusercontent.com/46211619/52909343-53e8af80-32ad-11e9-9dcc-ae0709c56206.jpg)|message on screen![message](https://user-images.githubusercontent.com/46211619/52909380-a6c26700-32ad-11e9-8dee-dfa9f51f453a.jpg)|-
-storage|manually placing paper|geneve mechanism![240px-geneva_mechanism_6spoke_animation](https://user-images.githubusercontent.com/46211619/52909465-b7bfa800-32ae-11e9-9520-cb46b0285a97.gif)|automatic roller mechanism to add paper(e.g. printer)|-
+storage|manually placing paper|geneve mechanism to add paper periodically![240px-geneva_mechanism_6spoke_animation](https://user-images.githubusercontent.com/46211619/52909465-b7bfa800-32ae-11e9-9520-cb46b0285a97.gif)|automatic roller mechanism to add paper(e.g. printer)|-
 cutting| rotary blade cutting![415zayl9qpl _sx450_](https://user-images.githubusercontent.com/46211619/52909792-13d8fb00-32b4-11e9-905a-83f9206beb64.jpg)|scissor![download 1](https://user-images.githubusercontent.com/46211619/52909824-631f2b80-32b4-11e9-8a2f-8127d6d99bbf.jpg)|laser cutting![laser cutter](https://user-images.githubusercontent.com/46211619/52909720-16872080-32b3-11e9-8419-38fe2c5c4c89.jpg)|hand held blade cutting![2015-blades-hand-held-paper-cutter-chrome-original-imafa5fgkymbg7bs](https://user-images.githubusercontent.com/46211619/52909793-14719180-32b4-11e9-97bb-96adfc8776dc.jpeg)|-
-cleaning|-|-|-|-
-design input|remote control|manual|automated|-
+cleaning|Air-blower![spt500-stanley-original-imaejfe5ksbzkdqn](https://user-images.githubusercontent.com/46211619/52909913-a0d08400-32b5-11e9-8ca4-cccf3140e6df.jpeg)|-|-|-
+design input|remote control|manual|pre-programmed/automated|-
 movement(blades)|-|-|-|-
 connectivity|wifi|bluetooth|-|-
-coding platform|arduino|raspberry-pi|-|-
+coding platform|arduino![arduino](https://user-images.githubusercontent.com/46211619/52909911-9f9f5700-32b5-11e9-9cac-7f3e233ca5c5.jpg)|raspberry-pi![450px-raspberry_pi_3_b _ 39906369025](https://user-images.githubusercontent.com/46211619/52909923-e1c89880-32b5-11e9-99ae-576d29e17e54.png)|-|-
 
 
 
