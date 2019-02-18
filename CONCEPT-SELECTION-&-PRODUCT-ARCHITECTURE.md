@@ -105,7 +105,7 @@ design no.|objectives|given score|justification
 |-|Sub System 1|Sub System 2|Sub System 4|
 |-|-|-|-|
 |Energy Interaction|0|0|0|
-|Material Interaction|0|1|0|
+|Material Interaction|0|1|1|
 |Data Interaction|1|0|0|
 |Spatial Interaction|0|1|0|
 
