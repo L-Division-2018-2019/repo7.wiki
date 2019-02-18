@@ -2,7 +2,8 @@
 
 * Stable.
 * Lightweight.
-* Withstand vibration.
+* withstand vibratin
+*safety
 * Well insulated.
 * Easy to use.
 
