@@ -48,7 +48,7 @@ design no.|objectives|given score|justification
  -|easy to use|-|it will not be esy to assemble and use laser.
 3|insulated|+|it is well insulated
  -|stability|0|it will be stable
- -|lightweight|+| the machine will be lightweight as not much systems are used in making.
+ -|lightweight|+| the machine will be light weight as all components are light weight.
 -|safety|++|the machine will be very safe for use. 
 -|easy to use|+|as it is manullly operatd it will be easy to use
 4|insulated|++|the machine is  well insulated.
