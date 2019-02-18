@@ -17,7 +17,7 @@
 |Insulated|8|
 |Easy to use|5|
 
-#   PUGH CHART
+## PUGH CHART
 
 objective|design1|design2|design3|design
 -|-|-|-|-
@@ -31,11 +31,29 @@ easy to use|datum|-|--|+
 total|datum|-20|13|13|45
 
 
-# Justification : 
+## Justification : 
 design no. 1|objectives|given score|justification
 -|-|-|-
-
-
+1|insulated|0|datum
+|stability|0|datum
+|lightweight|0|datum
+|safety|0|datum
+|easy to use|0|datum
+2|insulated||
+|stability||
+|lightweight||
+|safety||
+|easy to use||
+3|insulated||
+|stability||
+|lightweight||
+|safety||
+|easy to use||
+4|insulated||
+|stability||
+lightweight||
+safety||
+|easy to use||
 
 ## **Clustering of sub-function and functions into sub system in glass box**
 ![screenshot 19](https://user-images.githubusercontent.com/46972111/52918371-2be46500-331c-11e9-9224-3df8ada155dc.png)
