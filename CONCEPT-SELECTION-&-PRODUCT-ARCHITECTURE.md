@@ -32,28 +32,28 @@ total|datum|-20|13|45
 
 
 ## Justification : 
-design no. 1|objectives|given score|justification
+design no.|objectives|given score|justification
 -|-|-|-
 1|insulated|0|datum
-|stability|0|datum
-|lightweight|0|datum
-|safety|0|datum
-|easy to use|0|datum
-2|insulated|+|
-|stability|+|
-|lightweight|-|
-|safety|--|
-|easy to use|-|
-3|insulated|+|
-|stability|0|
-|lightweight|+|
-|safety|++|
-|easy to use|+|
-4|insulated|++|
-|stability|0|
-lightweight|+|
-safety|++|
-|easy to use|+|
+-|stability|0|datum
+-|lightweight|0|datum
+-|safety|0|datum
+-|easy to use|0|datum
+2|insulated|+| the design is well insulated
+-|stability|+|it is stable
+ -|lightweight|-|as it uses heavy machinery it will not be lightweight
+ -|safety|--|the machine uses laser for cutting hance it will not be safe for common people
+ -|easy to use|-|it will not be esy to assemble and use laser.
+3|insulated|+|it is well insulated
+ -|stability|0|it will be stable
+ -|lightweight|+| the machine will be lightweight as not much systems are used in making.
+-|safety|++|the machine will be very safe for use. 
+-|easy to use|+|as it is manullly operatd it will be easy to use
+4|insulated|++|the machine is  well insulated.
+ -|stability|0|As it is using motors and shfts it may be slightly unstable.
+ -|lightweight|+|the machine is lightweight
+ -|safety|++|As it is automated there is less chance of shock and cutting by blades.
+ -|easy to use|+|It will be preprogrammed input so it will be easy to use
 
 
 
