@@ -26,9 +26,9 @@ stability|datum|+|0|0
 lightweight|datum|--|+|+
 safety|datum|--|+|++
 easy to use|datum|-|--|+
-+score|datum|15|23|23|45
--score|datum|35|10|10|0
-total|datum|-20|13|13|45
++score|datum|15|23|45
+-score|datum|35|10|0
+total|datum|-20|13|45
 
 
 ## Justification : 
@@ -39,21 +39,21 @@ design no. 1|objectives|given score|justification
 |lightweight|0|datum
 |safety|0|datum
 |easy to use|0|datum
-2|insulated||
-|stability||
-|lightweight||
-|safety||
-|easy to use||
-3|insulated||
-|stability||
-|lightweight||
-|safety||
-|easy to use||
-4|insulated||
-|stability||
-lightweight||
-safety||
-|easy to use||
+2|insulated|+|
+|stability|+|
+|lightweight|-|
+|safety|--|
+|easy to use|-|
+3|insulated|+|
+|stability|0|
+|lightweight|+|
+|safety|++|
+|easy to use|+|
+4|insulated|++|
+|stability|0|
+lightweight|+|
+safety|++|
+|easy to use|+|
 
 
 
