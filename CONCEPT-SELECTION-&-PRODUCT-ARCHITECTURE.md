@@ -1,9 +1,8 @@
 ## List of Objectives Identified
 
 * Stable.
-* Lightweight.
-* withstand vibratin
-* safety
+* Light weight.
+* Withstand vibration.
 * Well insulated.
 * Easy to use.
 
@@ -45,16 +44,16 @@ design no.|objectives|given score|justification
 2|insulated|+| the design is well insulated
 -|stability|+|it is stable
  -|lightweight|-|as it uses heavy machinery it will not be lightweight
- -|safety|--|the machine uses the laser for cutting hance it will not be safe for common people
- -|easy to use|-|it will not be easy to assemble and use the laser.
+ -|safety|--|the machine uses laser for cutting hance it will not be safe for common people
+ -|easy to use|-|it will not be esy to assemble and use laser.
 3|insulated|+|it is well insulated
  -|stability|0|it will be stable
- -|lightweight|+| the machine will be lightweight as not many systems are used in making.
+ -|lightweight|+| the machine will be lightweight as not much systems are used in making.
 -|safety|++|the machine will be very safe for use. 
--|easy to use|+|as it is manually operated it will be easy to use.
-4|insulated|++|the machine is well insulated.
- -|stability|0|As it is using motors and shafts it may be slightly unstable than datum.
- -|lightweight|+|the machine is lightweight than datum.
+-|easy to use|+|as it is manullly operatd it will be easy to use
+4|insulated|++|the machine is  well insulated.
+ -|stability|0|As it is using motors and shfts it may be slightly unstable.
+ -|lightweight|+|the machine is lightweight
  -|safety|++|As it is automated there is less chance of shock and cutting by blades.
  -|easy to use|+|It will be preprogrammed input so it will be easy to use
 
@@ -62,6 +61,17 @@ design no.|objectives|given score|justification
 
 ## **Clustering of sub-function and functions into sub system in glass box**
 ![screenshot 19](https://user-images.githubusercontent.com/46972111/52918371-2be46500-331c-11e9-9224-3df8ada155dc.png)
+
+## Functional Tree vs Component Hierarchy
+
+|-|Functions|Components|
+|-|-|-|
+1|Paper input and processing|Paper storage space|
+|2|Movement of the blade|Horizontal gear system|
+|3|Choosing Design|switches|
+|4|Storage|Rectanglaur|
+|5| Indication| LED |
+|6| Cleaning| Brush |
 
  
 
