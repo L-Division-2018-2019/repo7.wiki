@@ -19,7 +19,7 @@
 
 ## PUGH CHART
 
-objective|design1|design2|design3|design
+objective|design1|design2|design3|design4
 -|-|-|-|-
 Insulated|datum|+|+|++
 stability|datum|+|0|0
@@ -30,7 +30,9 @@ easy to use|datum|-|--|+
 -score|datum|35|10|0
 total|datum|-20|13|45
 
+## concept design.
 
+design 4.
 ## Justification : 
 design no.|objectives|given score|justification
 -|-|-|-
