@@ -55,6 +55,8 @@ lightweight||
 safety||
 |easy to use||
 
+
+
 ## **Clustering of sub-function and functions into sub system in glass box**
 ![screenshot 19](https://user-images.githubusercontent.com/46972111/52918371-2be46500-331c-11e9-9224-3df8ada155dc.png)
 
