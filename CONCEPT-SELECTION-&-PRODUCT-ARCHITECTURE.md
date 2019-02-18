@@ -21,16 +21,19 @@
 
 objective|design1|design2|design3|design
 -|-|-|-|-
-Insulated||||
-stability||||
-lightweight||||
-safety||||
-easy to use||||
-
-
+Insulated|datum|+|+|++
+stability|datum|+|0|0
+lightweight|datum|--|+|+
+safety|datum|--|+|++
+easy to use|datum|-|--|+
++score|datum|15|23|23|45
+-score|datum|35|10|10|0
+total|datum|-20|13|13|45
 
 
 # Justification : 
+design no. 1|objectives|given score|justification
+-|-|-|-
 
 ### 1] Design idea 1: 
 
