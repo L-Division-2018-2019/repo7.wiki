@@ -80,7 +80,7 @@ design no.|objectives|given score|justification
 |SI.No| Sub System Name|
 |-|-|
 |1|Input System|
-|2|Paper Storage System||
+|2|Paper Storage System|
 |3|Paper cutting System|
 |4|Cleaning System|
 
