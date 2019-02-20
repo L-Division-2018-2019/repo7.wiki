@@ -89,7 +89,7 @@ design no.|objectives|given score|justification
 |-|-|-|-|
 |Energy Interaction|0|0|0|
 |Data Interaction|0|1|0|
-|Material Interaction|0|0|0|
+|Material Interaction|1|0|0|
 |Spatial Interaction|0|0|0|
 
            Sub System 2(Paper storage system)
