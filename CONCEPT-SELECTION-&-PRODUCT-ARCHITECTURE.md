@@ -68,7 +68,7 @@ design no.|objectives|given score|justification
 |-|-|-|
 1|Paper input and processing|Paper storage space|
 |2|Movement of the blade|Horizontal gear system|
-|3|Cutting|Sharp blade|
+|3|Cutting|Rotating blade|
 |4| Indication| LED |
 |5| Cleaning| Brush |
 
@@ -87,25 +87,25 @@ design no.|objectives|given score|justification
              Sub System 1(Input System)
 |-|paper storage system|paper cutting system|cleaning system
 |-|-|-|-|
-|Energy Interaction|1|0|0|
-|Data Interaction|1|0|0|
-|Material Interaction|1|0|0|
+|Energy Interaction|1|1|1|
+|Data Interaction|1|1|1|
+|Material Interaction|0|0|0|
 |Spatial Interaction|0|0|0|
 
            Sub System 2(Paper storage system)
 |-|input system|cutting system|cleaning system|
 |-|-|-|-|
-|Energy Interaction|0|1|0|
-|Data Interaction|0|1|0|
+|Energy Interaction|1|1|1|
+|Data Interaction|1|1|1|
 |Material Interaction|0|1|0|
-|Spatial Interaction|0|0|0|
+|Spatial Interaction|0|1|1|
 
           Sub System 3(Paper cutting system)
 |-|Input System |storage System|cleaning System |
 |-|-|-|-|
-|Energy Interaction|0|0|0|
+|Energy Interaction|1|0|0|
 |Material Interaction|0|1|1|
-|Data Interaction|1|0|1|
-|Spatial Interaction|0|1|0|
+|Data Interaction|1|1|1|
+|Spatial Interaction|1|1|1|
 
 
