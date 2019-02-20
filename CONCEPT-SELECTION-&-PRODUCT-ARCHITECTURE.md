@@ -86,7 +86,7 @@ design no.|objectives|given score|justification
 
 ## System Interaction Details Table
              Sub System 1(Input System)
-|-|Sub System 2|Sub System 3|Sub System 4|
+|-|pape storage system|pape cutting system|cleaning system
 |-|-|-|-|
 |Energy Interaction|0|0|0|
 |Data Interaction|0|1|0|
@@ -94,7 +94,7 @@ design no.|objectives|given score|justification
 |Spatial Interaction|0|0|0|
 
            Sub System 2(Paper storage system)
-|-|Sub System 1|Sub System 3|Sub System 4|
+|-|input system|cutting system|cleaning system|
 |-|-|-|-|
 |Energy Interaction|0|1|0|
 |Data Interaction|1|0|0|
@@ -102,7 +102,7 @@ design no.|objectives|given score|justification
 |Spatial Interaction|0|0|0|
 
           Sub System 3(Paper cutting system)
-|-|Sub System 1|Sub System 2|Sub System 4|
+|-|Input System |storage System|cutting System |
 |-|-|-|-|
 |Energy Interaction|0|0|0|
 |Material Interaction|0|1|1|
