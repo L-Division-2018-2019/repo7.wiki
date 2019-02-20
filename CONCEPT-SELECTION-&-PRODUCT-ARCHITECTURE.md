@@ -102,7 +102,7 @@ design no.|objectives|given score|justification
 |Spatial Interaction|0|0|0|
 
           Sub System 3(Paper cutting system)
-|-|Input System |storage System|cutting System |
+|-|Input System |storage System|cleaning System |
 |-|-|-|-|
 |Energy Interaction|0|0|0|
 |Material Interaction|0|1|1|
