@@ -87,8 +87,8 @@ design no.|objectives|given score|justification
              Sub System 1(Input System)
 |-|paper storage system|paper cutting system|cleaning system
 |-|-|-|-|
-|Energy Interaction|0|0|0|
-|Data Interaction|0|1|0|
+|Energy Interaction|1|0|0|
+|Data Interaction|1|0|0|
 |Material Interaction|1|0|0|
 |Spatial Interaction|0|0|0|
 
@@ -96,7 +96,7 @@ design no.|objectives|given score|justification
 |-|input system|cutting system|cleaning system|
 |-|-|-|-|
 |Energy Interaction|0|1|0|
-|Data Interaction|1|0|0|
+|Data Interaction|0|1|0|
 |Material Interaction|0|1|0|
 |Spatial Interaction|0|0|0|
 
@@ -105,7 +105,7 @@ design no.|objectives|given score|justification
 |-|-|-|-|
 |Energy Interaction|0|0|0|
 |Material Interaction|0|1|1|
-|Data Interaction|1|0|0|
+|Data Interaction|1|0|1|
 |Spatial Interaction|0|1|0|
 
 
