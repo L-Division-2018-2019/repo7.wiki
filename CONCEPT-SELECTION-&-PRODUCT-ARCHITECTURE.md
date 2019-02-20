@@ -68,10 +68,9 @@ design no.|objectives|given score|justification
 |-|-|-|
 1|Paper input and processing|Paper storage space|
 |2|Movement of the blade|Horizontal gear system|
-|3|Choosing Design|switches|
-|4|Storage|Rectanglaur|
-|5| Indication| LED |
-|6| Cleaning| Brush |
+|3|Cutting|Sharp blade|
+|4| Indication| LED |
+|5| Cleaning| Brush |
 
  
 
@@ -86,7 +85,7 @@ design no.|objectives|given score|justification
 
 ## System Interaction Details Table
              Sub System 1(Input System)
-|-|pape storage system|pape cutting system|cleaning system
+|-|paper storage system|paper cutting system|cleaning system
 |-|-|-|-|
 |Energy Interaction|0|0|0|
 |Data Interaction|0|1|0|
