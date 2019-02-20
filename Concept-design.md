@@ -65,28 +65,10 @@ storage|manually placing paper|geneve mechanism to add paper periodically![240px
 cutting| rotary blade cutting![415zayl9qpl _sx450_](https://user-images.githubusercontent.com/46211619/52909792-13d8fb00-32b4-11e9-905a-83f9206beb64.jpg)|scissor![download 1](https://user-images.githubusercontent.com/46211619/52909824-631f2b80-32b4-11e9-8a2f-8127d6d99bbf.jpg)|laser cutting![laser cutter](https://user-images.githubusercontent.com/46211619/52909720-16872080-32b3-11e9-8419-38fe2c5c4c89.jpg)|hand held blade cutting![2015-blades-hand-held-paper-cutter-chrome-original-imafa5fgkymbg7bs](https://user-images.githubusercontent.com/46211619/52909793-14719180-32b4-11e9-97bb-96adfc8776dc.jpeg)|-
 cleaning|Air-blower![spt500-stanley-original-imaejfe5ksbzkdqn](https://user-images.githubusercontent.com/46211619/52909913-a0d08400-32b5-11e9-8ca4-cccf3140e6df.jpeg)|-|-|-
 design input|remote control|manual|pre-programmed/automated|-
-movement(blades)|-|-|-|-
 connectivity|wifi|bluetooth|-|-
 coding platform|arduino![arduino](https://user-images.githubusercontent.com/46211619/52909911-9f9f5700-32b5-11e9-9cac-7f3e233ca5c5.jpg)|raspberry-pi![450px-raspberry_pi_3_b _ 39906369025](https://user-images.githubusercontent.com/46211619/52909923-e1c89880-32b5-11e9-99ae-576d29e17e54.png)|-|-
 
 #   CONCEPT DESIGN
 
-design no. 1
-
-![kardiguddi](https://user-images.githubusercontent.com/46211619/52922565-12591280-3348-11e9-8dcd-e044f0db32ab.jpeg)
-
-design no.2
-
-![louis paul](https://user-images.githubusercontent.com/46211619/52922566-12591280-3348-11e9-915d-21e22f5b5de1.jpeg)
-
-design no. 3
-![rajnish](https://user-images.githubusercontent.com/46211619/52922567-12f1a900-3348-11e9-9093-292df367ee3f.jpeg)
-
-
-design no. 4
-TOP VIEW
-![whatsapp image 2019-02-18 at 12 04 33 am 1](https://user-images.githubusercontent.com/46211619/52922570-138a3f80-3348-11e9-8d77-498009cdc034.jpeg)
-SIDE VIEW
-![whatsapp image 2019-02-18 at 12 04 33 am](https://user-images.githubusercontent.com/46211619/52922571-138a3f80-3348-11e9-80eb-ad3092d020aa.jpeg)
 
 
