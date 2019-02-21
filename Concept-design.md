@@ -62,3 +62,13 @@ Steps|User Actions | system behavior|
 
 
 #   CONCEPT DESIGN
+## Design 1
+![img_20190220_214856](https://user-images.githubusercontent.com/46972111/53145026-a6cfa900-35c4-11e9-9daa-2c8fe4dbd417.jpg)
+## Design 2
+![img_20190220_214931](https://user-images.githubusercontent.com/46972111/53145027-a7683f80-35c4-11e9-9be1-146c63268753.jpg)
+![img_20190220_214946](https://user-images.githubusercontent.com/46972111/53145028-a7683f80-35c4-11e9-9c21-5ecce728d02e.jpg)
+## design 3
+![img_20190220_215000](https://user-images.githubusercontent.com/46972111/53145030-a8996c80-35c4-11e9-9ff7-e79db310aa92.jpg)
+## Design 4
+![img_20190220_215011](https://user-images.githubusercontent.com/46972111/53145031-a9320300-35c4-11e9-9753-a356450c93ac.jpg)
+
