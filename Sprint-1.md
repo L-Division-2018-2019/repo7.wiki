@@ -6,4 +6,4 @@ The sprint 1 assembly is complete.
 
  1) Foam sheet - Cutting and joining
  
- 2)For fixing nuts and bolts - Drilling
+  2)For fixing nuts and bolts - Drilling
