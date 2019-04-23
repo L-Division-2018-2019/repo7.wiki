@@ -77,7 +77,6 @@ Making a paper cutting machine which cuts 3-4 geometric designs such as square, 
 
 * Cuts the geometric shape such as triangular ,rectangular ,square.
 * Indicate once cutting is finished.
-* The machine should even clean the remaining bits of paper.
 
 
 # Version 1.3
