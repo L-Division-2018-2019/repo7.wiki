@@ -5,7 +5,7 @@ Sprint 2 is complete.
 
 ### Subsystem Name - Cutting
 
-###Fabrication Plan
+### Fabrication Plan
 
  1) Blade - Cutting and welding
 
