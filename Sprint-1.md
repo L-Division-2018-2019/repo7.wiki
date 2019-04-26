@@ -6,6 +6,11 @@ The sprint 1 assembly is complete.
 
 ### Fabrication Plan
 
-  1) Foam sheet - Cutting and joining
+  1)Foam sheet - Cutting and joining
  
   2)For fixing nuts and bolts - Drilling
+
+### program
+
+### built sub system photo
+
