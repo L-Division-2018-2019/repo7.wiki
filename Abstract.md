@@ -2,3 +2,4 @@
 In today's world everything is getting automated and requires less human interaction. Even the smallest tasks are getting automated with the help of machines . Considering the basic paper cutting operation , there is a need to cut the paper more precisely and on a larger scale which will reduce human work and saves time. When it comes to the need of the people, they would want a bot which is easy to use and satisfy many of their needs.
 
 ### Solution
+We designed a bot to do the task which works on Bluetooth via a phone which makes it easier to use and operate. It cuts the paper as it moves on it and the commands are given by the user with the help of an app. The main objective is to cut paper in required size with efficiency . The prototype of our model can be used to in real working bots which can be used for human use in large scale production.
