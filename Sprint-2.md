@@ -10,3 +10,10 @@ Sprint 2 is complete.
  1) Blade - Cutting and welding
 
  2) For joining nuts and bolts - Drilling (4 mm)
+
+### Blade
+![BLADE10](https://user-images.githubusercontent.com/46972111/56867883-d8238580-6a08-11e9-9b32-051c514abddb.PNG)
+
+### Program
+
+     No specific code (code same as of bot)
