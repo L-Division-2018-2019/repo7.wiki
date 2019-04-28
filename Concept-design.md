@@ -39,12 +39,7 @@ Steps|User Actions | system behavior|
 3||Adjust the blade|
 4||Paper is cut in required design|
 5||Indicates that paper is cut|
-### Cleaning
-Steps|User Actions | system behavior|
--|-|-|
-1||Lift the blade|
-2|Remove the design||
-3||Remove the waste paper|
+
 
 # **FUNCTIONAL TREE**
 ![screenshot 10](https://user-images.githubusercontent.com/46972111/52736550-1d324100-2ff0-11e9-80db-0820b357729a.png)
