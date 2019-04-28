@@ -13,11 +13,11 @@
 
 
 ##   CIRCUIT DIAGRAM
+![circuit15](https://user-images.githubusercontent.com/46972111/56868153-3140e880-6a0c-11e9-8f2f-5281d757b6e6.PNG)
+
+
 
 
 ##   BOM
  
-![bom6](https://user-images.githubusercontent.com/46972111/56867611-a0b2da00-6a04-11e9-893b-8e572f3630e5.PNG)
-
-
-
+![bom15](https://user-images.githubusercontent.com/46972111/56868068-423d2a00-6a0b-11e9-9ec3-0755f27f3f5f.PNG)
