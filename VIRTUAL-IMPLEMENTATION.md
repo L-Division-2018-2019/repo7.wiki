@@ -14,7 +14,6 @@
 
 ##   CIRCUIT DIAGRAM
 
-![moving](https://user-images.githubusercontent.com/46211619/56602228-9d8da780-661a-11e9-9a4a-2bdcf6c8ad07.PNG)
 
 ##   BOM
  
