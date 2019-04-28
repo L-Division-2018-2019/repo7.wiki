@@ -10,7 +10,7 @@ The sprint 1 assembly is complete.
  
   2)For fixing nuts and bolts - Drilling
 
-### program
+### Program
 
-### built sub system photo
+### Built sub system photo
 
