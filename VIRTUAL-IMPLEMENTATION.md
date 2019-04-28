@@ -9,12 +9,16 @@
 ## IMG 5
 ![Screenshot (15)](https://user-images.githubusercontent.com/46211619/56601927-f6a90b80-6619-11e9-8740-fdb4343cdadd.png)
 ##   FLOWCHART
-![Capture222](https://user-images.githubusercontent.com/46211619/56775669-b26a6680-67e5-11e9-836b-819d149b25ad.PNG)
+  ![FLOWCHART10](https://user-images.githubusercontent.com/46972111/56867789-4e26ed00-6a07-11e9-8492-6ad93ff9340e.PNG)
+
 
 ##   CIRCUIT DIAGRAM
 
 ![moving](https://user-images.githubusercontent.com/46211619/56602228-9d8da780-661a-11e9-9a4a-2bdcf6c8ad07.PNG)
 
 ##   BOM
+ 
+![bom6](https://user-images.githubusercontent.com/46972111/56867611-a0b2da00-6a04-11e9-893b-8e572f3630e5.PNG)
 
-![bom](https://user-images.githubusercontent.com/46211619/56775728-0b39ff00-67e6-11e9-8833-6f1d833e4b2b.PNG)
+
+
