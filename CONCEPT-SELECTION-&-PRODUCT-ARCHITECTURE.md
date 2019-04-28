@@ -80,7 +80,7 @@ design no.|objectives|given score|justification
 |1|Input System|
 |2|Paper Storage System|
 |3|Paper cutting System|
-|4|Cleaning System|
+
 
 ## System Interaction Details Table
              Sub System 1(Input System)
