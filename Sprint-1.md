@@ -206,3 +206,5 @@ if((data=='0') )
 
 ![Screenshot (15)](https://user-images.githubusercontent.com/46211619/56601927-f6a90b80-6619-11e9-8740-fdb4343cdadd.png)
 
+## Circuit 
+![circuit25](https://user-images.githubusercontent.com/46972111/56877455-db039200-6a6b-11e9-9f02-d5bb20506219.PNG)
