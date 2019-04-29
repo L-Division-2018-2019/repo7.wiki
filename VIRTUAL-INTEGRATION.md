@@ -13,6 +13,5 @@
 
 ## BILL OF MATAERIAL
 
-![bom15](https://user-images.githubusercontent.com/46972111/56868068-423d2a00-6a0b-11e9-9ec3-0755f27f3f5f.PNG)
-
+![bom20](https://user-images.githubusercontent.com/46972111/56877239-30d73a80-6a6a-11e9-9d9f-7b8777f00868.PNG)
 
