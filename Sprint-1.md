@@ -5,10 +5,17 @@ The sprint 1 assembly is complete.
 ### Subsystem Name - Movement
 
 ### Fabrication Plan
+PART|DIMENSION|FABRICATION PLAN
+-|-|-
+Foam sheet|12*9| Cutting and joining
+nuts and bolts|2M*20|joining motors and other components
 
-  1)Foam sheet - Cutting and joining
+###   INTERACTION ASPECT DETAILS
+### 1. 4 motor clamps motors are fixed at the 4 corners of the bot.
+### 2. dc motors are fixed at every clamp and wheels are put in the dc motors.
  
-  2)For fixing nuts and bolts - Drilling
+ 
+
 
 ### Program
 void setup()
@@ -196,15 +203,15 @@ if((data=='0') )
 
   
 
-### Built sub system photo
+###  Built sub system photo
 
-## IMG 1
+###  IMG 1
 
 ![Screenshot (14)](https://user-images.githubusercontent.com/46211619/56601924-f6107500-6619-11e9-8535-6e56f5f1e8a3.png)
 
-## IMG 2
+###  IMG 2
 
 ![Screenshot (15)](https://user-images.githubusercontent.com/46211619/56601927-f6a90b80-6619-11e9-8740-fdb4343cdadd.png)
 
-## Circuit 
+###  Circuit diagram of bot 
 ![circuit25](https://user-images.githubusercontent.com/46972111/56877455-db039200-6a6b-11e9-9f02-d5bb20506219.PNG)
