@@ -11,8 +11,8 @@ Foam sheet|12*9| Cutting and joining
 nuts and bolts|2M*20|joining motors and other components
 
 ###   INTERACTION ASPECT DETAILS
-### 1. 4 motor clamps motors are fixed at the 4 corners of the bot to provide support for the dc motor.
-### 2. 4 dc motors are put at 4 clamp and wheels are put in the dc motors to make the bot movable.
+ 1. 4 motor clamps are fixed at the 4 corners of the bot to provide support for the dc motor.
+ 2. 4 dc motors are attached to 4 clamps and wheels are put in the dc motors to make the bot movable.
  
  
 
@@ -203,15 +203,8 @@ if((data=='0') )
 
   
 
-###  Built sub system photo
+###  Built Model:
 
-###  IMG 1
+![7b35eb7b-0781-49d0-8a72-49f8e4880c35](https://user-images.githubusercontent.com/46972111/57195547-9e56ff80-6f71-11e9-8757-4744c1e54e18.jpg)
 
-![Screenshot (14)](https://user-images.githubusercontent.com/46211619/56601924-f6107500-6619-11e9-8535-6e56f5f1e8a3.png)
-
-###  IMG 2
-
-![Screenshot (15)](https://user-images.githubusercontent.com/46211619/56601927-f6a90b80-6619-11e9-8740-fdb4343cdadd.png)
-
-###  Circuit diagram of bot 
-![circuit25](https://user-images.githubusercontent.com/46972111/56877455-db039200-6a6b-11e9-9f02-d5bb20506219.PNG)
+                            Subsysytem 1:Movement
