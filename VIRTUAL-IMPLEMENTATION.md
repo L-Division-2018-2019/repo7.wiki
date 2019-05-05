@@ -1,11 +1,6 @@
-##  PAPER CUTTTING BOT
- 
-![Screenshot (7)](https://user-images.githubusercontent.com/46211619/56601553-13910f00-6619-11e9-934c-b130568b4ef2.png)
-![Screenshot (46)](https://user-images.githubusercontent.com/46211619/56890790-1ddb5f00-6a98-11e9-8f7c-5a6f3b81508f.png)
-![Screenshot (47)](https://user-images.githubusercontent.com/46211619/56890792-1ddb5f00-6a98-11e9-936e-adb24667801e.png)
+### Sub-System 1:Movement
 
-## MOVING PART OF BOT
-
+ ## 3-D:Model
 ![Screenshot (14)](https://user-images.githubusercontent.com/46211619/56601924-f6107500-6619-11e9-8535-6e56f5f1e8a3.png)
 
 ![Screenshot (15)](https://user-images.githubusercontent.com/46211619/56601927-f6a90b80-6619-11e9-8740-fdb4343cdadd.png)
@@ -19,6 +14,21 @@
 
 
 
-##   BILL OF MATERIAL
- ![bom20](https://user-images.githubusercontent.com/46972111/56877239-30d73a80-6a6a-11e9-9d9f-7b8777f00868.PNG)
+##   BILL OF MATERIALS
+  ### Sprint:1
+![bomfinal](https://user-images.githubusercontent.com/46972111/57195948-90a37900-6f75-11e9-8c89-c164265b0935.PNG)
+
+## Sub-System 2:Cutting
+   
+ ![blade3d](https://user-images.githubusercontent.com/46972111/57196050-96e62500-6f76-11e9-83e0-68b390f779be.PNG)
+
+## BILL OF MATERIALS
+ ### Sprint:2
+![bomcutting](https://user-images.githubusercontent.com/46972111/57196199-25a77180-6f78-11e9-9ae8-26912295412b.PNG)
+
+## FLOW CHART
+  No specific flow chart
+## CIRCUIT DIAGRAM
+  No specific circuit diagram
+
 
