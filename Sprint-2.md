@@ -11,9 +11,12 @@ Sprint 2 is complete.
 
  2) For joining nuts and bolts - Drilling (4 mm)
 
-### Blade
-![BLADE10](https://user-images.githubusercontent.com/46972111/56867883-d8238580-6a08-11e9-9b32-051c514abddb.PNG)
 
 ### Program
 
      No specific code (code same as of bot)
+
+###  Built Model
+![fc9bf647-42c0-473b-85a7-b44ca8292567](https://user-images.githubusercontent.com/46972111/57195709-5c2ebd80-6f73-11e9-81c2-33a9986068da.jpg)
+       
+                               Subsystem 2: Cutting
