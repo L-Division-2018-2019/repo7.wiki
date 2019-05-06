@@ -76,12 +76,11 @@ Making a paper cutting machine which cuts 3-4 geometric designs such as square,l
 ## Identifying functions
 
 * Cuts the geometric shape such as linear,circular and square.
-* Indicate once cutting is finished.
 
 
 # Version 1.3
 
-Design a paper cutting machine which can cut predefined geometric shapes such as linear,circular and square shape on a A4 sheets of paper (21 x 29.7 sq cm). It should be able to continuously work for atleast 3 hours with throughput of 1 design/minute. Machine should be portable (Weight of 3 kgs), cost should not exceed Rs 4000 and should be able to withstand vibrations. .The machine should indicate the user once the cutting operation is done.
+Design a paper cutting machine which can cut predefined geometric shapes such as linear,circular and square shape on a A4 sheets of paper (21 x 29.7 sq cm). It should be able to continuously work for atleast 3 hours with throughput of 1 design/minute. Machine should be portable (Weight of 3 kgs), cost should not exceed Rs 4000 and should be able to withstand vibrations. 
 
 
  
